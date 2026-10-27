@@ -1,0 +1,9 @@
+:root {
+  --pf-primary: #0056B3;
+  --pf-secondary: #0f172a;
+  --pf-accent: #8B1A1A;
+  --pf-surface: #0b1120;
+  --pf-font-heading: 'Outfit', sans-serif;
+  --pf-font-body: 'Inter', sans-serif;
+  --pf-btn-radius: 8px;
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "id": 4000,
+    "project_id": "3genpressurewashing",
+    "question": "What is the difference between pressure washing and soft washing?",
+    "answer": "Pressure washing uses high-pressure water for hard surfaces like concrete driveways and stone walkways, while soft washing blends low-pressure rinsing with specialized, eco-safe cleaning agents to safely cleanse vinyl siding, stucco, and shingles without surface damage.",
+    "category": "General",
+    "service_slug": "general",
+    "city_slug": null,
+    "sort_order": 1,
+    "created_at": "2026-10-26T19:27:39.734Z",
+    "project_prefix": "3GP",
+    "company_name": "[3GP] 3 Gen Pressure Washing, LLC (3gen-pressure-washing)",
+    "search_index_text": "3GP 3 Gen Pressure Washing, LLC 3gen-pressure-washing 3genpressurewashing {\"id\": 4000, \"answer\": \"Pressure washing uses high-pressure water for hard surfaces like concrete driveways and stone walkways, while soft washing blends low-pressure rinsing with specialized, eco-safe cleaning agents to safely cleanse vinyl siding, stucco, and shingles without surface damage.\", \"category\": \"General\", \"question\": \"What is the difference between pressure washing and soft washing?\", \"city_slug\": null, \"created_at\": \"2026-10-26T19:27:39.734129+00:00\", \"project_id\": \"3genpressurewashing\", \"sort_order\": 1, \"company_name\": \"[3GP] 3 Gen Pressure Washing, LLC (3gen-pressure-washing)\", \"service_slug\": \"general\", \"project_prefix\": \"3GP\"}"
+  },
+  {
+    "id": 4001,
+    "project_id": "3genpressurewashing",
+    "question": "Will high pressure damage my vinyl siding or roof shingles?",
+    "answer": "No, because we strictly use soft washing for delicate surfaces like vinyl siding, composite soffits, and asphalt shingles. We never apply destructive high pressure to surfaces that require gentle chemical eradication of organic growth.",
+    "category": "General",
+    "service_slug": "general",
+    "city_slug": null,
+    "sort_order": 2,
+    "created_at": "2026-10-26T19:27:39.734Z",
+    "project_prefix": "3GP",
+    "company_name": "[3GP] 3 Gen Pressure Washing, LLC (3gen-pressure-washing)",
+    "search_index_text": "3GP 3 Gen Pressure Washing, LLC 3gen-pressure-washing 3genpressurewashing {\"id\": 4001, \"answer\": \"No, because we strictly use soft washing for delicate surfaces like vinyl siding, composite soffits, and asphalt shingles. We never apply destructive high pressure to surfaces that require gentle chemical eradication of organic growth.\", \"category\": \"General\", \"question\": \"Will high pressure damage my vinyl siding or roof shingles?\", \"city_slug\": null, \"created_at\": \"2026-10-26T19:27:39.734129+00:00\", \"project_id\": \"3genpressurewashing\", \"sort_order\": 2, \"company_name\": \"[3GP] 3 Gen Pressure Washing, LLC (3gen-pressure-washing)\", \"service_slug\": \"general\", \"project_prefix\": \"3GP\"}"
+  },
+  {
+    "id": 4002,
+    "project_id": "3genpressurewashing",
+    "question": "How often should a driveway or concrete patio be cleaned?",
+    "answer": "In the Pacific Northwest and Inland Empire, annual concrete surface cleaning prevents slick algae buildup, removes automotive fluids, and protects concrete sealer integrity from harsh winter freeze-thaw cycles.",
+    "category": "General",
+    "service_slug": "general",
+    "city_slug": null,
+    "sort_order": 3,
+    "created_at": "2026-10-26T19:27:39.734Z",
+    "project_prefix": "3GP",
+    "company_name": "[3GP] 3 Gen Pressure Washing, LLC (3gen-pressure-washing)",
+    "search_index_text": "3GP 3 Gen Pressure Washing, LLC 3gen-pressure-washing 3genpressurewashing {\"id\": 4002, \"answer\": \"In the Pacific Northwest and Inland Empire, annual concrete surface cleaning prevents slick algae buildup, removes automotive fluids, and protects concrete sealer integrity from harsh winter freeze-thaw cycles.\", \"category\": \"General\", \"question\": \"How often should a driveway or concrete patio be cleaned?\", \"city_slug\": null, \"created_at\": \"2026-10-26T19:27:39.734129+00:00\", \"project_id\": \"3genpressurewashing\", \"sort_order\": 3, \"company_name\": \"[3GP] 3 Gen Pressure Washing, LLC (3gen-pressure-washing)\", \"service_slug\": \"general\", \"project_prefix\": \"3GP\"}"
+  },
+  {
+    "id": 4003,
+    "project_id": "3genpressurewashing",
+    "question": "Are your cleaning solutions safe for pets, plants, and landscaping?",
+    "answer": "Yes. Our team pre-wets all surrounding landscaping, applies biodegradable, pet-friendly cleaning agents, and performs extensive post-treatment fresh-water flushes on all vegetation.",
+    "category": "General",
+    "service_slug": "general",
+    "city_slug": null,
+    "sort_order": 4,
+    "created_at": "2026-10-26T19:27:39.734Z",
+    "project_prefix": "3GP",
+    "company_name": "[3GP] 3 Gen Pressure Washing, LLC (3gen-pressure-washing)",
+    "search_index_text": "3GP 3 Gen Pressure Washing, LLC 3gen-pressure-washing 3genpressurewashing {\"id\": 4003, \"answer\": \"Yes. Our team pre-wets all surrounding landscaping, applies biodegradable, pet-friendly cleaning agents, and performs extensive post-treatment fresh-water flushes on all vegetation.\", \"category\": \"General\", \"question\": \"Are your cleaning solutions safe for pets, plants, and landscaping?\", \"city_slug\": null, \"created_at\": \"2026-10-26T19:27:39.734129+00:00\", \"project_id\": \"3genpressurewashing\", \"sort_order\": 4, \"company_name\": \"[3GP] 3 Gen Pressure Washing, LLC (3gen-pressure-washing)\", \"service_slug\": \"general\", \"project_prefix\": \"3GP\"}"
+  }
+]

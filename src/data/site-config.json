@@ -3,7 +3,7 @@
     "name": "3 Gen Pressure Washing, LLC",
     "legalName": "3 Gen Pressure Washing, LLC",
     "shortName": "3 Gen Pressure Washing",
-    "phone": "509-939-8757",
+    "phone": "(509) 939-8757",
     "phoneFormatted": "(509) 939-8757",
     "phoneClean": "+15099398757",
     "email": "t.alcala@3genpw.com",
@@ -68,5 +68,22 @@
   "cta": {
     "primary": "Get a Free Quote",
     "secondary": "View Our Services"
+  },
+  "phone": "(509) 939-8757",
+  "formattedPhone": "(509) 939-8757",
+  "phoneFormatted": "(509) 939-8757",
+  "phoneClean": "5099398757",
+  "email": "t.alcala@3genpw.com",
+  "theme": {
+    "primaryColor": "#0056B3",
+    "secondaryColor": "#0f172a",
+    "accentColor": "#8B1A1A",
+    "surfaceColor": "#0b1120",
+    "fontHeading": "Outfit",
+    "fontBody": "Inter",
+    "themePreset": "homeowner-trust",
+    "heroLayout": "split-form",
+    "buttonStyle": "rounded-lg",
+    "navStyle": "sticky-glass"
   }
 }

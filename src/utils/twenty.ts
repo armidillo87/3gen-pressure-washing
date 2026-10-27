@@ -127,7 +127,6 @@ export async function getCities() {
         }
       `);
 
-      console.log(`[Twenty CRM Cities] GraphQL query succeeded, merging with static cities fallback.`);
       cachedCities = citiesFallback;
       return citiesFallback;
     } catch (err: any) {
@@ -167,7 +166,6 @@ export async function getServices() {
         }
       `);
 
-      console.log(`[Twenty CRM Services] GraphQL query succeeded, merging with static services fallback.`);
       cachedServices = servicesFallback;
       return servicesFallback;
     } catch (err: any) {
@@ -361,7 +359,6 @@ export async function getCopy(projectSlug = '3gen-pressure-washing') {
         }
       }
 
-      console.log(`[Twenty CRM Copy] Reconstructed copy successfully from ${edges.length} approved records.`);
       cachedCopy = copy;
       return copy;
     } catch (err: any) {
