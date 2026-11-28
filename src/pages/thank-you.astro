@@ -1,0 +1,44 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Header from '@/components/Header.astro';
+import Footer from '@/components/Footer.astro';
+import { getProjectConfig } from '@/utils/twenty';
+
+const siteConfig = await getProjectConfig('3gen-pressure-washing');
+const { business } = siteConfig;
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": business.url || "https://3genpressurewashing.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Quote Request Received", "item": `${business.url || "https://3genpressurewashing.com"}/thank-you/` }
+  ]
+};
+---
+
+<BaseLayout title={`Quote Request Received | ${business.name}`} description={`Thank you for contacting ${business.name}. Your exterior cleaning estimate request has been received.`} schema={breadcrumbSchema}>
+  <Header slot="header" transparent={false} />
+
+  <section style="min-height: 70vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 160px 20px 80px; background: var(--brand-primary-dark); color: #ffffff;">
+    <div style="max-width: 640px;">
+      <nav aria-label="Breadcrumb" style="margin-bottom: 1.5rem; font-size: 0.875rem; color: rgba(255,255,255,0.88);">
+        <a href="/" style="color: #ffffff; text-decoration: underline;">Home</a>
+        <span style="margin: 0 0.5rem;">/</span>
+        <span>Quote Request Received</span>
+      </nav>
+      <div style="font-size: 3.5rem; margin-bottom: 1.25rem;">✓</div>
+      <h1 style="font-family: var(--font-display); font-size: 2.75rem; color: #ffffff; margin-bottom: 1rem; line-height: 1.15;">
+        Your Pressure Washing Estimate Request Is In
+      </h1>
+      <p style="font-size: 1.15rem; color: rgba(255,255,255,0.92); margin-bottom: 2rem; line-height: 1.6;">
+        Thank you for reaching out to {business.name}. Our crew has received your property details and will follow up within 1 business day. For immediate scheduling, call <a href={`tel:${business.phoneClean}`} style="color: #ffffff; font-weight: 700; text-decoration: underline;">{business.phone}</a>.
+      </p>
+      <div style="display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center;">
+        <a href="/services/" class="btn btn--accent btn--lg">Explore Exterior Cleaning Services</a>
+        <a href="/" class="btn btn--primary btn--lg">Return to Homepage</a>
+      </div>
+    </div>
+  </section>
+
+  <Footer slot="footer" />
+</BaseLayout>

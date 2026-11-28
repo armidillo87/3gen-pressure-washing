@@ -346,7 +346,8 @@ h6 {
 }
 
 .nav--transparent {
-  background: linear-gradient(180deg, rgba(0, 0, 0, 0.5) 0%, transparent 100%);
+  background-color: rgba(8, 14, 30, 0.96);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .nav--solid {
@@ -1633,4 +1634,34 @@ a.seasonal-calendar__service-label:hover {
     margin: 4px 0 0 28px;
     line-height: 1.4;
   }
+}
+
+/* WCAG 2.2 AA Contrast Hardening (PFD-783) */
+.nav__link {
+  color: #FFFFFF !important;
+}
+.nav__phone {
+  color: #7DD3FC !important;
+}
+.resi-hero__label,
+.quote-section__text .label,
+.section--dark .label,
+.section--charcoal .label,
+.hero .label,
+.page-hero .label,
+[style*="#080E1E"] .label,
+[style*="#0F172A"] .label,
+[style*="--charcoal"] .label,
+[style*="--black"] .label {
+  color: #7DD3FC !important;
+}
+.quote-form__tcpa a {
+  color: #FFFFFF !important;
+  text-decoration: underline;
+}
+
+.area-pill {
+  background-color: #0F172A !important;
+  color: #FFFFFF !important;
+  border: 1px solid rgba(15, 23, 42, 0.25);
 }

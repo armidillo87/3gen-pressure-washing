@@ -138,7 +138,7 @@ const breadcrumbSchema = {
                   type="tel"
                   id="feedback-phone"
                   name="phone"
-                  placeholder="(509) 555-1234"
+                  placeholder="(509) 939-8757 (Optional)"
                   class="feedback-form__input"
                   autocomplete="tel"
                 />
@@ -149,7 +149,7 @@ const breadcrumbSchema = {
                   type="email"
                   id="feedback-email"
                   name="email"
-                  placeholder="you@email.com"
+                  placeholder="name@domain.com"
                   required
                   class="feedback-form__input"
                   autocomplete="email"
@@ -322,7 +322,7 @@ const breadcrumbSchema = {
         submitBtn.disabled = true;
 
         try {
-          const res = await fetch('/api/lead', {
+          const res = await fetch('/api/lead?type=feedback', {
             method: 'POST',
             body: new FormData(feedbackForm),
           });
